@@ -1,0 +1,10 @@
+2025-10-01 00:18:33 - Membuat file log awal untuk backup
+2025-10-01 00:18:33 - Backup berhasil dibuat ke backup/backup.zip
+2025-10-01 00:19:24 - Membuat file catatan: backup/PENTING.txt
+2025-10-01 00:19:24 - Catatan berhasil diarsipkan: backup/PENTING.txt.zip
+2025-10-01 00:33:58 - Skip file non-txt: app.log
+2025-10-01 00:33:58 - Ekstraksi selesai. Total file .txt: 0
+2025-10-01 00:41:10 - Membuat file catatan: backup/PENTING.txt
+2025-10-01 00:41:10 - Catatan berhasil diarsipkan: backup/PENTING.txt.zip
+2025-10-01 19:34:11 - Membuat file log awal untuk backup
+2025-10-01 19:34:11 - Backup berhasil dibuat ke backup/backup.zip

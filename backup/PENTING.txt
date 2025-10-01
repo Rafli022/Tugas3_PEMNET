@@ -1,0 +1,8 @@
+=== CATATAN MAHASISWA ===
+Mata Kuliah: Pemrograman Internet
+
+Konsep Penting:
+1. FileInputStream/FileOutputStream
+2. BufferedInputStream/BufferedOutputStream
+3. ZipInputStream/ZipOutputStream
+4. Stream Layering untuk performa
